@@ -20,7 +20,7 @@ tests = [
   "pytest >=9.2.0",
   "pytest-cov >= 7.1.0",
   "responses >= 0.26.0",
-  "tox >= 4.67.0",
+  "tox >=4.68.0",
   "tox-uv >=1.38.0",
 ]
 
