@@ -21,7 +21,7 @@ tests = [
   "pytest-cov >= 7.1.0",
   "responses >= 0.26.0",
   "tox >= 4.67.0",
-  "tox-uv >= 1.37.0",
+  "tox-uv >=1.38.0",
 ]
 
 [project]
