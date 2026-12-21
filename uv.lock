@@ -435,7 +435,7 @@ tests = [
     { name = "pytest-cov", specifier = ">=7.1.0" },
     { name = "responses", specifier = ">=0.26.0" },
     { name = "tox", specifier = ">=4.70.0" },
-    { name = "tox-uv", specifier = ">=1.39.0" },
+    { name = "tox-uv", specifier = ">=1.40.0" },
 ]
 
 [[package]]
